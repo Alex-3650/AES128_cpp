@@ -5,6 +5,6 @@
 #include "menu.h"
 
 int main() {
-    // runMenu();
+    runMenu();
     return 0;
 }
